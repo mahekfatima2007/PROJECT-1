@@ -1,0 +1,16 @@
+devops and CICD pipeline
+why organization need devops
+faster delivery
+higher quality
+lesser spending 
+reduce outages
+what devops is all about
+new mindset
+new methodology
+new tools
+types of cloud services
+laas:infrastructure as a servie
+paas:platform as a service
+saas:software as a service
+faas:function as a service
+

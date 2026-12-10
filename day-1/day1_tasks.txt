@@ -1,0 +1,14 @@
+mv move or rename files
+cp copy files or directories
+file identify and show the file
+cat display the full content
+pwd print working directory
+ls list files and directories
+rmdir removes an empty directories 
+cd change directory
+i have learned cloud computing
+they are AWS 
+Azure
+GCP
+SDLC
+

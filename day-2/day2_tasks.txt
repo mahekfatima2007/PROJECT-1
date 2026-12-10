@@ -1,0 +1,12 @@
+devops implementation workflow
+planning
+version control
+integration and orchestrationds
+configuration management and development
+infrastructure as code and observability
+career roadmap 
+linux flavours 
+core skill stack to focus on
+ai and data cloud job roles
+example of agile sprints
+

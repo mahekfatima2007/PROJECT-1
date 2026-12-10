@@ -1,0 +1,13 @@
+features of         waterfall process     and       agile process
+approach : linear,sequential                         iterative incremental
+delivery :  difficult                                 easy
+stages of devops
+plan
+code
+build 
+test
+release
+deploy
+operate
+monitor
+
